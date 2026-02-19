@@ -1,4 +1,4 @@
-name: .github\workflows
+name: lap
 
 on:
   push:
@@ -25,7 +25,7 @@ jobs:
         with:
           context: ./
           push: true
-          tags: ${{ secrets.DOCKER_USERNAME }}/.github\workflows:latest
+          tags: ${{ secrets.DOCKER_USERNAME }}/lap:latest
           cache-from: type=gha
           cache-to: type=gha,mode=max
 
