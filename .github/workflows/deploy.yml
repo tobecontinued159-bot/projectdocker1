@@ -39,7 +39,7 @@ jobs:
 
           # Navigate to the folder where docker-compose.yml is located
           # Adjust this path if your server structure is different
-          cd $HOME/app/ieat-frontend
+          cd $HOME/app/nginx-ui
 
           # Pull the latest image
           sudo docker compose pull
